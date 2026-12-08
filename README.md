@@ -10,6 +10,6 @@ total_time: "4.5h"
 ## December 8th: <Finished!>
 
 A very fun an exciting journey for my first project. I'm not too sure about all the requirements but I am happy to finish.
-
+https://docs.google.com/spreadsheets/d/17RSr1FF8sQZ2nJd-iWU6mntgfo5RG5D2ZFCRh6QqyUc/edit?usp=sharing
 I'm not sure how to add a photo
 **Total time spent: 4.5h**
